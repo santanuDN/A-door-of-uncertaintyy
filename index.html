@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The Drishti’s Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  background: #ffeef8;
+  text-align: center;
+  color: #444;
+}
+h1 {
+  font-size: 2em;
+  color: #ff66b3;
+}
+.portal-door {
+  margin-top: 50px;
+  width: 200px;
+  cursor: pointer;
+}
+.hidden {
+  display: none;
+}
+.world {
+  margin-top: 20px;
+}
+img.photo {
+  max-width: 80%;
+  border: 5px solid #ffb6d9;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.note {
+  font-style: italic;
+  color: #d94f8d;
+  margin-bottom: 20px;
+}
+.heart {
+  font-size: 3em;
+  color: #ff3366;
+  cursor: pointer;
+}
+.final-message {
+  background: white;
+  padding: 20px;
+  margin: 20px;
+  border: 3px solid #ff66b3;
+  border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<div id="door-scene">
+  <h1>Princess Drishti</h1>
+  <p>Tap the magical door to enter your kingdom...</p>
+  <img src="door.png" alt="Magical Door" class="portal-door" onclick="enterPortal()">
+</div>
+
+<div id="world-scene" class="hidden">
+  <h1>Welcome to Your Fairytale World 🌸</h1>
+  <div class="world">
+    <img src="photo1.jpg" class="photo">
+    <div class="note">Even the flowers blush when you walk by… the sun tries, but you outshine it.</div>
+
+    <img src="photo2.jpg" class="photo">
+    <div class="note">Every festival becomes a little brighter when you arrive… magic hides in your smile.</div>
+
+    <img src="photo3.jpg" class="photo">
+    <div class="note">In a meadow of colors, the rarest bloom is you.</div>
+  </div>
+  <div class="heart" onclick="showFinal()">💖</div>
+</div>
+
+<div id="final-scene" class="hidden">
+  <div class="final-message">
+    <p>In every fairytale, in every dream,<br>
+    no matter the time or the place…<br>
+    you are my once upon a time and my happily ever after.</p>
+  </div>
+</div>
+
+<script>
+function enterPortal() {
+  document.getElementById('door-scene').classList.add('hidden');
+  document.getElementById('world-scene').classList.remove('hidden');
+}
+function showFinal() {
+  document.getElementById('world-scene').classList.add('hidden');
+  document.getElementById('final-scene').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
